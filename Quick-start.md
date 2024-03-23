@@ -37,12 +37,9 @@ In the project directory, there must be a .ponycfg file where project settings a
 
 ```
 [File Name] = pony
-
-[Additional Files start]
-[Additional Files end]
 ```
 
-### In this example, it is indicated that the output file will be named pony.exe and there are no additional files.
+### In this example, it is indicated that the output file will be named pony.exe.
 
 Your code should be in .psc and .psh (header) files.
 
