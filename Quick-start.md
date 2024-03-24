@@ -18,8 +18,7 @@ The PonyScript compiler is a tool that transforms source code written in PonyScr
 - Integration with Existing Libraries: The ability to use libraries written in C++ or having a connection with it expands the development capabilities in PonyScript.
 
 ### Limitations
-- Dependency on GCC: Successful compilation of PonyScript requires GCC to be present in the system, which could be a limiting factor in some development environments.
-  
+
 - Possible Compatibility Issues: Using GCC may lead to some compatibility issues, especially when porting the program to platforms not supported by GCC.
 
 ## Usage Example
