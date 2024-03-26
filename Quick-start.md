@@ -40,7 +40,7 @@ In the project directory, there must be a .ponycfg file where project settings a
 
 ### In this example, it is indicated that the output file will be named pony.exe.
 
-Your code should be in .psc and .psh (header) files.
+Your code should be in .psc files.
 
 # Compilation and Execution
 ```
