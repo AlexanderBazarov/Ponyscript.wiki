@@ -60,6 +60,9 @@ The main library of the language is lib.dll, it is automatically included in you
   - range(int, int): function returns List of numbers in range.
 
 # Working with Strings
+
+You can make a formatted string use this sintax f"some text {code} text"
+
 ### Working with strings in PonyScript is done using the `ponystring` class.
 
 - Methods of the `ponystring` class:
