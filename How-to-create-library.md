@@ -19,10 +19,7 @@ description = A date-time library
 
 6. **Implement Functionality**: Write the code for your library, implementing the desired functionality. Ensure that your code follows best practices, is well-documented, and is properly tested.
 
-7. **Build**: Compile your library code into a format suitable for distribution. For C++, this typically involves compiling source files into a static or dynamic library.
+7. **Test**: Test your library thoroughly to ensure it behaves as expected and handles edge cases gracefully.
 
-8. **Test**: Test your library thoroughly to ensure it behaves as expected and handles edge cases gracefully.
-
-9. **Distribute**: Once your library is tested and ready for use, consider packaging it for distribution. You may want to create installation instructions or provide documentation to help users understand how to use your library.
 
 By following these steps, you can create a well-structured and functional library that others can easily use in their projects.
