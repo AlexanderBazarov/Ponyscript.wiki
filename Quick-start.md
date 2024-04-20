@@ -61,8 +61,6 @@ The main library of the language is lib.dll, it is automatically included in you
 
 # Working with Strings
 
-You can make a formatted string use this sintax f"some text {code} text"
-
 ### Working with strings in PonyScript is done using the `ponystring` class.
 
 - Methods of the `ponystring` class:
@@ -77,6 +75,8 @@ You can make a formatted string use this sintax f"some text {code} text"
   - trim(): Removes spaces from the beginning and end of the string.
   - isEmpty(): Checks if the string is empty.
   - isDigit(): Checks if the string consists only of digits.
+
+  You can make a formatted string use this sintax f"some text {code} text"
 
 # Working with Lists
 ## Working with lists in PonyScript is done using the `List` class.
