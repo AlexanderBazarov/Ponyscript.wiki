@@ -57,6 +57,7 @@ The main library of the language is lib.dll, it is automatically included in you
   - readkey(): function to wait for a key press.
   - str(): function to convert bool, int, double to string.
   - to_int(): function to convert string to int.
+  - range(int, int): function returns List of numbers in range.
 
 # Working with Strings
 ### Working with strings in PonyScript is done using the `ponystring` class.
